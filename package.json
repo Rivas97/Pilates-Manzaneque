@@ -15,6 +15,6 @@
   "author": "Devscola",
   "license": "Apache-2.0",
   "dependencies": {
-    "cordova-android": "^7.0.0"
+    "cordova-android": "^14.0.1"
   }
 }
